@@ -1,6 +1,6 @@
 /* Drift Summit site: light, readable, big-company policy look. Always light (a forced dark theme made the old pages hard to read). */
 :root {
-  color-scheme: light;
+  color-scheme: only light;
   --text: #3c4043; --head: #0f172a; --mut: #5f6368; --line: #e3e7ee; --soft: #f6f8fb;
   --acc: #1a56db; --acc-soft: #eef3ff; --sun: #ffb020;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
